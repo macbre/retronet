@@ -34,7 +34,8 @@
 // const page = 'https://web.archive.org/web/20041115004755/http://www.mozilla.org/products/firefox/';
 // const page = 'https://web.archive.org/web/20061128234502/http://youtube.com/';
 // const page = 'https://web.archive.org/web/20051220080305/https://del.icio.us/';
-const page = 'https://web.archive.org/web/20071015074643/http://www.tumblr.com/';
+// const page = 'https://web.archive.org/web/20071015074643/http://www.tumblr.com/';
+const page = 'https://web.archive.org/web/20021128191300/http://www.topgear.com/';
 //           ^^^^
 
 export default page;
