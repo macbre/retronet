@@ -26,7 +26,7 @@ log.info('Screenshot file', path);
   });
 
   // 1032 x 620
-  await page.setViewport({width: 1004, height: 602, deviceScaleFactor: 1});
+  await page.setViewport({width: 1004, height: 614, deviceScaleFactor: 1});
 
   page.on('requestfinished', (req) => {
     log.info('Response', `<${req.url()}>`);

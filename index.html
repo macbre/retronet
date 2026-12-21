@@ -91,6 +91,37 @@
             padding: 0 2px;
         }
 
+        /* browser names, swapped by the optional body.netscape class */
+        .browser-name::after {
+            content: 'Microsoft Internet Explorer';
+        }
+
+        footer .browser-name::after {
+            content: 'Microsoft Internet Expl...';
+        }
+
+        /*
+         * Optional Netscape Communicator 4 look: <body class="netscape">
+         */
+        body.netscape {
+            background-image: url(assets/netscape.png);
+        }
+
+        .netscape article {
+            top: 107px;
+            height: 611px;
+        }
+
+        .netscape header address {
+            top: 89px;
+            left: 194px;
+        }
+
+        .netscape .browser-name::after,
+        .netscape footer .browser-name::after {
+            content: 'Netscape';
+        }
+
         #overlay {
             background: url(assets/crt_overlay.png);
             background-size: cover;
@@ -100,17 +131,17 @@
             position: absolute;
         }
     </style>
-    <body>
+    <body class="netscape">
         <header>
-            <h1><span id="title">Example</span> - Microsoft Internet Explorer</h1>
+            <h1><span id="title">Example</span> - <span class="browser-name"></span></h1>
             <address>http://foo.bar</address>
         </header>
         <article>
-            <img id="screenshot" src="screenshot.png" width="1004" height="602" />
+            <img id="screenshot" src="screenshot.png" width="1004" height="614" />
         </article>
 
         <footer>
-            <h1>Microsoft Internet Expl...</h1>
+            <h1><span class="browser-name"></span></h1>
         </footer>
 
         <section id="clock">17:24</section>
